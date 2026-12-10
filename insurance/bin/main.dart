@@ -13,7 +13,7 @@ void main() {
       status: 'active',
       startDate: DateTime(2023, 1, 15),
     ),
-    Policy(
+    Policy(  
       id: AppConstants.defaultHealthInsuranceId,
       name: AppConstants.defaultHealthInsuranceName,
       annualPremium: AppConstants.defaultHealthInsurancePremium,
